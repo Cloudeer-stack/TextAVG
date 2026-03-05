@@ -1,0 +1,5 @@
+{
+  "name": "TextAVG 剧本编辑器",
+  "description": "专业级文字冒险游戏可视化编辑器。支持多分支剧情、数值判定、NPC管理及实时预览。Built with Angular & Gemini.",
+  "requestFramePermissions": []
+}
